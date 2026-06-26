@@ -1,0 +1,1 @@
+El CrossFit es una modalidad deportiva que tiene como beneficios promover la mejora de la capacidad cardiorrespiratoria, el acondicionamiento físico y la resistencia muscular, mediante la combinación de ejercicios funcionales y aeróbicos de alta intensidad.
